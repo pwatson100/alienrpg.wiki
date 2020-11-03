@@ -1,1 +1,1 @@
-<https://github.com/pwatson100/alienrpg/wiki/Mother-Instructions>
+[Mother Instructions](https://github.com/pwatson100/alienrpg/wiki/Mother-Instructions)
