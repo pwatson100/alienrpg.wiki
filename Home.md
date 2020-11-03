@@ -1,1 +1,1 @@
-Welcome to the alienrpg wiki!
+<https://github.com/pwatson100/alienrpg/wiki/Mother-Instructions>
