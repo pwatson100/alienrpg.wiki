@@ -70,18 +70,16 @@
   <br />
 
   <h3 class="headng2"><span>Header (1)</span></h3>
-  <img src="https://github.com/pwatson100/alienrpg/blob/master/images/mother-instructions/character-header.webp" />
+  <img src="https://github.com/pwatson100/alienrpg/blob/master/images/mother-instructions/character-header.webp" /> <br>
   Health is not automatically calculated so needs to be updated manually as per the rules.
-  <br />
   <br />
   For the GM, an NPC tick box is visible which changes the Token settings for the actor (see Tokens section).
   <br /><br />
 
   <h3 class="headng2"><span>Details (2)</span></h3>
   In the Career dropdown you can select the appropriate career for the PC. <br />
-  The details boxes are text fields to record short details about the PC's. 
+  The details boxes are text fields to record short details about the PC's. <br>
     <img src="https://github.com/pwatson100/alienrpg/blob/master/images/mother-instructions/character-details.webp" />
-
 
   <h3 class="headng2"><span>Tracking (3)</span></h3>
   The left sidebar enables the player to track Experience, Radiation, Conditions, Consumables and Armor. <br />
@@ -101,7 +99,7 @@
 
   <h2 class="headng"><span>Skills Tab (4)</span></h2>
   The Skills tab lists the skills available to players. These are updated by the player during character creation. <br />
-    <img src="https://github.com/pwatson100/alienrpg/blob/master/images/mother-instructions/moskills.webp" />
+    <img src="https://github.com/pwatson100/alienrpg/blob/master/images/mother-instructions/skills.webp" />
 
   Left mouse click will roll the value, taking into account current stress dice. <br />
   A Right mouse click will display a modifier dialogue box allowing you to add or subtract Base and Stress dice to the roll. <br />
@@ -117,7 +115,7 @@
   The Talents and Agenda/Story Cards sections allow the player/GM to drop talent and agenda items (see below) onto the characters sheet. Clicking on the item’s name will display the items description
   at the bottom of the sheet. A second click hides the description.
   <br /><br />
-  Right Clicking on the edit icon to the right will display a context menu allowing the PCs version of the item to be edited or deleted. 
+  Right Clicking on the edit icon to the right will display a context menu allowing the PCs version of the item to be edited or deleted. <br>
       <img src="https://github.com/pwatson100/alienrpg/blob/master/images/mother-instructions/con-edit.webp" />
 
   <h2 class="headng"><span>Inventory Tab (5)</span></h2>
@@ -140,8 +138,6 @@
   Weapons cannot be fired when Inactive.
   <br />
     <img src="https://github.com/pwatson100/alienrpg/blob/master/images/mother-instructions/inv-inact.webp" />
-
-  &nbsp;<span class="inv-inact">&nbsp;</span>&nbsp;
   <br />
   Left clicking on the items image (1) will Activate the item. When Active right clicking on the item image will make it Inactive. Only Active weapons can be clicked on for rolls.
   <br /><br />
@@ -171,49 +167,55 @@
   <br /><br />
   <h3 class="headng2"><span>Details (2)</span></h3>
   The main section of the General tab has the same fields as the Character sheet except for Signature Item as per the rules Synthetics do not have them. <br />
-  &nbsp;<span class="synthetic-details">&nbsp;</span>&nbsp; <br /><br />
+      <img src="https://github.com/pwatson100/alienrpg/blob/master/images/mother-instructions/synthetic-details.webp" />
+
   <h3 class="headng2"><span>Tracking (3)</span></h3>
   Synthetics do not suffer from Radiation or Conditions, so these are omitted from the left sidebar. <br /><br />
   While the rules state they do not have consumables, I have left Power for them as I am sure they use items that consume power which should be tracked.
   <br />
-  &nbsp;<span class="synthetic-consumables">&nbsp;</span>&nbsp; <br /><br />
+      <img src="https://github.com/pwatson100/alienrpg/blob/master/images/mother-instructions/synthetic-consumables.webp" />
+
   The Skills and Inventory tabs operate the same as for a Character sheet
   <br /><br />
   <h2 class="headng"><span>Creature Sheets</span></h2>
-  &nbsp;<span class="creature-sheet-img">&nbsp;</span>&nbsp;
+      <img src="https://github.com/pwatson100/alienrpg/blob/master/images/mother-instructions/creature-sheet-img.webp" />
+
   <br />
   <h3 class="headng2"><span>Header (1)</span></h3>
-  &nbsp;<span class="creature-header">&nbsp;</span>&nbsp; <br />
+      <img src="https://github.com/pwatson100/alienrpg/blob/master/images/mother-instructions/creature-header.webp" />
+
   When creating a Creature, the Health is represented as [current health]/[total health], i.e. 6/6. When the creature is injured the [current health] value should be manually reduced. These values are
   used in the token health bar for the creatures (See Tokens).
 
-  <br /><br />
   By default, values are not entered for Mobility, Observation and Acid Splash as not all creatures have these abilities.
-  <br /><br />
+
 
   <h3 class="headng2"><span>Attack Table (2)</span></h3>
   Clicking on the Attack Table drop down will show a list of any attack tables that you have created in the "Alien Tables> Alien Creature Tables" folder. Once selected the table can be rolled against
   by clicking on the "Roll Attack" button.
   <br />
-  &nbsp;<span class="creature-attack-dropdown">&nbsp;</span>&nbsp;
+      <img src="https://github.com/pwatson100/alienrpg/blob/master/images/mother-instructions/creature-attack-dropdown.webp" />
+
   <br />
   The result appears in the chat window as a GM only message, so the GM can narrate the action and add more flair and detail.
   <br /><br />
   As with all chat messages, the detailed dice break down of any damage rolls can be seen by clicking on the dice icon in the chat window.
   <br />
-  &nbsp;<span class="chat-roll">&nbsp;</span>&nbsp; <br /><br />
+      <img src="https://github.com/pwatson100/alienrpg/blob/master/images/mother-instructions/chat-roll.webp" />
+
   The Special Abilities section allows quick notes to be added with respect to the Creature or situation. More detailed notes can be added on the Notes tab in the rich text editor.
   <br /><br />
   <h2 class="headng"><span>Territories</span></h2>
 
   The territories sheet allows you to create details about each of the sectors in space which you can share with the players.
   <br />
-  &nbsp;<span class="territories-general">&nbsp;</span>&nbsp;
+      <img src="https://github.com/pwatson100/alienrpg/blob/master/images/mother-instructions/territories-general.webp" />
+
   <br />
   On the Systems tab you can drag systems (created as Items), clicking on the system name will open the associated sheet. <br />
   A right click on the Edit icon brings up the context menu to edit and delete the system attached to that sector.
   <br />
-  &nbsp;<span class="territories-systems">&nbsp;</span>&nbsp;
+      <img src="https://github.com/pwatson100/alienrpg/blob/master/images/mother-instructions/territories-systems.webp" />
 
   <br /><br />
 
@@ -226,16 +228,19 @@
   sheet.
 
   <br />
-  &nbsp;<span class="vehicle-general">&nbsp;</span>&nbsp; <br /><br />
+      <img src="https://github.com/pwatson100/alienrpg/blob/master/images/mother-instructions/vehicle-general.webp" />
+
 
   The Inventory tab allows the PCs to roll for the weapons on that vehicle. The GM should make all the players "Owners" of the vehicle in order for them to interact with it. They should right click to
   activate the modifier box and add the appropriate number of attribute, skill and stress dice for the test.
   <br />
-  &nbsp;<span class="vehicle-inv">&nbsp;</span>&nbsp;
+      <img src="https://github.com/pwatson100/alienrpg/blob/master/images/mother-instructions/vehicle-inv.webp" />
+
   <br />
   The Crew tab allows the GM/Players to record the Pilot and Gunner for the ship and the total of their attribute, skill and stress dice for reference.
   <br />
-  &nbsp;<span class="vehicle-crew">&nbsp;</span>&nbsp;
+      <img src="https://github.com/pwatson100/alienrpg/blob/master/images/mother-instructions/vehicle-crew.webp" />
+
 
   <br /><br />
   <h1 class="headng"><span>Items/Item Types</span></h1>
@@ -255,7 +260,8 @@
   The item sheet is for generic items for use within the game. When a new item is created, choose the relevant item sub category from the dropdown. This will dynamically change the sheet to include
   any relevant stats for that item type on its Attributes tab.
   <br />
-  &nbsp;<span class="item-dropdown">&nbsp;</span>&nbsp;
+      <img src="https://github.com/pwatson100/alienrpg/blob/master/images/mother-instructions/item-dropdown.webp" />
+
   <br />
   Any stats entered for the item will have an in-system effect once the item is "Active".
   <br />
@@ -263,7 +269,8 @@
   <br /><br />
   The modifiers tab allows you to add any +/- effects using the item may have on the PCs attributes or skills.
   <br />
-  &nbsp;<span class="modifiers-img">&nbsp;</span>&nbsp;
+      <img src="https://github.com/pwatson100/alienrpg/blob/master/images/mother-instructions/modifiers-img.webp" />
+
   <br />
   Modifiers also have an in-system effect once the item is "Active".
   <br /><br />
@@ -272,9 +279,11 @@
   Select the type on the sheet (Ranged or Melee) and the sheet will dynamically change to the relevant stats for that weapon type. The Class field is a text field which allow you to classify the
   weapon. This is not a required field and can be left blank.
   <br />
-  &nbsp;<span class="melee-img">&nbsp;</span>&nbsp;
+      <img src="https://github.com/pwatson100/alienrpg/blob/master/images/mother-instructions/melee-img.webp" />
+
   <br />
-  &nbsp;<span class="ranged-img">&nbsp;</span>&nbsp;
+      <img src="https://github.com/pwatson100/alienrpg/blob/master/images/mother-instructions/ranged-img.webp" />
+
   <br />
 
   For a Melee weapon the range will be set to Engaged, for Ranged weapons select the appropriate range from the dropdown list. The Cost field will convert the input to a currency so all you need to
@@ -288,11 +297,13 @@
 
   Setting up different armor types is simple as there are only two main stats to be considered, Armor Rating and Air Supply.
   <br />
-  &nbsp;<span class="armor-img">&nbsp;</span>&nbsp;
+      <img src="https://github.com/pwatson100/alienrpg/blob/master/images/mother-instructions/armor-img.webp" />
+
   <br />
   The additional modifiers some armor can have on attributes and abilities can be found on the Modifiers tab.
   <br />
-  &nbsp;<span class="armor-mods">&nbsp;</span>&nbsp; <br /><br />
+      <img src="https://github.com/pwatson100/alienrpg/blob/master/images/mother-instructions/armor-mods.webp" />
+
   The stats and modifiers on the sheet will be used in rolls when the weapon is "Active".
 
   <br /><br />
@@ -301,7 +312,8 @@
   The Planet-System sheet provides a method of documenting any planets the party might encounter during their missions. The fields are basic text and are intended to contain summaries. Where more
   detail is required, use the Rich Text editor in the Description tab. Once created these can be dragged onto the Territories sheet as previously mentioned.
   <br />
-  &nbsp;<span class="planet-system-img">&nbsp;</span>&nbsp;
+      <img src="https://github.com/pwatson100/alienrpg/blob/master/images/mother-instructions/planet-system-img.webp" />
+
   <br />
 
   <br /><br />
@@ -333,10 +345,11 @@
 
   When a Character actor is dragged onto a Scene the token will show resource bars for Stress and Health when the cursor is hovered over the token:
   <br />
-  &nbsp;<span class="character-token">&nbsp;</span>&nbsp; <br /><br />
+      <img src="https://github.com/pwatson100/alienrpg/blob/master/images/mother-instructions/character-token.webp" />
   For Creatures, the Health resource bar is shown:
   <br />
-  &nbsp;<span class="creature-token">&nbsp;</span>&nbsp; <br /><br />
+      <img src="https://github.com/pwatson100/alienrpg/blob/master/images/mother-instructions/creature-token.webp" />
+
   By default, NPCs and Creature tokens are set as Hostile and Unlinked.
   <br /><br />
   <br /><br />
@@ -346,7 +359,8 @@
   For Strength, Agility, Wits and Empathy rolls a Left mouse click will roll the value and Right mouse click will display a modifier box allowing additional dice to be added or subtracted as indicated
   by the GM.
   <br />
-  &nbsp;<span class="agil-mod">&nbsp;</span>&nbsp; <br /><br />
+      <img src="https://github.com/pwatson100/alienrpg/blob/master/images/mother-instructions/agil-mod.webp" />
+
   <br />
   Stress is automatically added on a Push (see Rolls below) but any other adjustments to a characters Stress need to be made manually. The Stress value is taken into account on all dice rolls.
   <br /><br />
@@ -354,7 +368,8 @@
   <br /><br />
   This will add/subtract the entered value (+x or -x) to the roll nad does not change the number of dice rolled.
   <br />
-  &nbsp;<span class="stress-mod">&nbsp;</span>&nbsp; &nbsp; <br /><br />
+      <img src="https://github.com/pwatson100/alienrpg/blob/master/images/mother-instructions/stress-mod.webp" />
+
   Supply rolls are made by clicking on the parachute icon. Any failures (1's) will automatically be deducted from the total and the items giving that value will be decremented.
   <br /><br />
   For Armor rolls the player just clicks on "Armor" and the appropriate number of dice are rolled with the result appearing in the character window. As before, the value depends on the equipped armor
@@ -370,17 +385,20 @@
   To allow players to make multiple PUSHes there is a check box in the chat window "Allow multi-push". <br />
   When the situation complies with the Talent criteria the player checks the box, <b>before pushing the roll</b>, they then PUSH as normal and a Stress point is added to their sheet.
   <br />
-  &nbsp;<span class="mpush1">&nbsp;</span>&nbsp; &nbsp; <br /><br />
+      <img src="https://github.com/pwatson100/alienrpg/blob/master/images/mother-instructions/mpush1.webp" />
+
   <br />
   The results of the PUSH will display along with the total to that point and a second PUSH button will show (as long as there are no Facehuggers).
   <br />
-  &nbsp;<span class="mpush2">&nbsp;</span>&nbsp; &nbsp; <br /><br />
+      <img src="https://github.com/pwatson100/alienrpg/blob/master/images/mother-instructions/mpush2.webp" />
+
   <br />
   If the results of the second push are sufficient they just inform the GM of the result and continue playing using those results.
   <br /><br />
   If there are still not enough successes to complete the task the player can push the roll a second time and an additional Stress point is added to the sheet.
   <br />
-  &nbsp;<span class="mpush3">&nbsp;</span>&nbsp; &nbsp; <br /><br />
+      <img src="https://github.com/pwatson100/alienrpg/blob/master/images/mother-instructions/mpush3.webp" />
+
   <br />
   Once again the total number of successes will be displayed for all three rolls. <br /><br />
   <h2 class="headng2"><span>Creatures</span></h2>
@@ -389,7 +407,8 @@
   <br /><br />
   Where creatures have the "Acid Splash" ability, a left click will display a dialogue box requesting the amount of damage the PC inflicted on the creature.
   <br />
-  &nbsp;<span class="acid-splash-popup">&nbsp;</span>&nbsp;
+      <img src="https://github.com/pwatson100/alienrpg/blob/master/images/mother-instructions/acid-splash-popup.webp" />
+
   <br />
   This is added to the creatures “Acid Attack” value and the corresponding number of base dice are rolled with the result displayed in the chat window. For each success, the PC suffers the appropriate
   amount of damage as outlined in the core rules which should be manually applied by the player.
@@ -412,6 +431,8 @@
   When rolling for initiative in the combat tracker the combatants will now be sorted in ascending order.
 
   <br />
+      <img src="https://github.com/pwatson100/alienrpg/blob/master/images/mother-instructions/initiative-roll.webp" />
+
   &nbsp;<span class="initiative-roll">&nbsp;</span>&nbsp; <br /><br />
   When adding Creatures if their speed is greater than 1, clones will automatically be created equal to their speed. <br />
   If not required the GM can remove them by using the context menu.
@@ -419,15 +440,18 @@
   You can manually clone NPCs/Creatures by right clicking on an actor in the combat tracker you will see "Clone Actor" option appear. This will create a clone of the selected actor to allow the GM to
   give a Creature multiple initiative rolls. An actors initiative can be manually adjusted by selecting "Update Actor".
   <br /><br />
-  &nbsp;<span class="clone-actor">&nbsp;</span>&nbsp; &nbsp;<span class="roll-clone">&nbsp;</span>&nbsp;
+      <img src="https://github.com/pwatson100/alienrpg/blob/master/images/mother-instructions/clone-actor.webp" />
+    <img src="https://github.com/pwatson100/alienrpg/blob/master/images/mother-instructions/roll-clone.webp" />
+
   <br />
   Additionally, in the chat window an initiative card will be displayed. If you wish to modify these images you can by creating your own images (250x349px) png files and storing them in the
   \images\cards directory. Name the images in ascending order card-1.png to card-10.png. <br />
-  &nbsp;<span class="init-chat-norm">&nbsp;</span>&nbsp; <br /><br />
+      <img src="https://github.com/pwatson100/alienrpg/blob/master/images/mother-instructions/init-chat-norm.webp" />
+
   If you have purchased either the Starter Set or Core Rules these will automatically be replaced with the official Initiative cards.
   <br />
+    <img src="https://github.com/pwatson100/alienrpg/blob/master/images/mother-instructions/init-chat-cards.webp" />
 
-  &nbsp;<span class="init-chat-cards">&nbsp;</span>&nbsp; <br /><br />
 
   There are only 10 initiative cards, so if you have a combat with more than 10 actors and roll initiative the system will show a warning and only make rolls for 10 of the actors.
   <br /><br />
@@ -463,18 +487,19 @@
   There are a number of system configuration options available to GM and players under Configuration Settings>System Settings:
   <br />
   <h3 class="headng2"><span>GM Configuration Options</span></h3>
+    <img src="https://github.com/pwatson100/alienrpg/blob/master/images/mother-instructions/gm-settings.webp" />
 
-  &nbsp;<span class="gm-settings">&nbsp;</span>&nbsp; <br /><br />
   Hopefully, most of the settings are self-explanatory.
   <br /><br />
   Enabling the "Add Settings Button" will place a quick access button on the Configure Settings sidebar to quickly allow the GM and Players to change fonts and text colours.
   <br />
-  &nbsp;<span class="style-button-settings">&nbsp;</span>&nbsp; <br /><br />
+      <img src="https://github.com/pwatson100/alienrpg/blob/master/images/mother-instructions/style-button-settings.webp" />
+
 
   <br />
   <h3 class="headng2"><span>Player Configuration Options</span></h3>
+    <img src="https://github.com/pwatson100/alienrpg/blob/master/images/mother-instructions/player-settings.webp" />
 
-  &nbsp;<span class="player-settings">&nbsp;</span>&nbsp; <br /><br />
 
   <h3 class="headng2"><span>Font and Colour Configuration Options</span></h3>
   When I first created the system, I wanted to give the feel of the old CRT monitors you see in the films. While this initially looks good after playing for a while the text style and colour can be a
@@ -484,7 +509,9 @@
   In order to make the system more accessible, there are configuration options available to change these settings for individual players. &nbsp;<span class="style-settings">&nbsp;</span>&nbsp;
   <br /><br />
   <br />
-  &nbsp;<span class="font-picker-img">&nbsp;</span>&nbsp; &nbsp;<span class="colour-picker-img">&nbsp;</span>&nbsp; <br /><br />
+      <img src="https://github.com/pwatson100/alienrpg/blob/master/images/mother-instructions/font-picker-img.webp" />
+    <img src="https://github.com/pwatson100/alienrpg/blob/master/images/mother-instructions/colour-picker-img.webp" />
+
   Clicking the Reset button will return the system to the defaults.
   <br /><br />
   <h1 class="headng"><span>Macros</span></h1>
