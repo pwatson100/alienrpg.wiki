@@ -64,14 +64,13 @@
   <br /><br />
 
   <h2 class="headng"><span>Characters</span></h2>
-
-
+<img src="https://github.com/pwatson100/alienrpg/blob/master/images/mother-instructions/character-sheet-img.webp" />
 
   <h2 class="headng"><span>General Tab</span></h2>
   <br />
 
   <h3 class="headng2"><span>Header (1)</span></h3>
-  &nbsp;<span class="character-header">&nbsp;</span>&nbsp; <br />
+  <img src="https://github.com/pwatson100/alienrpg/blob/master/images/mother-instructions/character-header.webp" />
   Health is not automatically calculated so needs to be updated manually as per the rules.
   <br />
   <br />
@@ -80,11 +79,14 @@
 
   <h3 class="headng2"><span>Details (2)</span></h3>
   In the Career dropdown you can select the appropriate career for the PC. <br />
-  The details boxes are text fields to record short details about the PC's. &nbsp;<span class="character-details">&nbsp;</span>&nbsp;
+  The details boxes are text fields to record short details about the PC's. 
+    <img src="https://github.com/pwatson100/alienrpg/blob/master/images/mother-instructions/character-details.webp" />
+
 
   <h3 class="headng2"><span>Tracking (3)</span></h3>
   The left sidebar enables the player to track Experience, Radiation, Conditions, Consumables and Armor. <br />
-  &nbsp;<span class="character-consumables">&nbsp;</span>&nbsp; <br />
+    <img src="https://github.com/pwatson100/alienrpg/blob/master/images/mother-instructions/character-consumables.webp" />
+
   Experience, Radiation and Conditions are radio buttons. Left mouse click to set and Right mouse click to unset.
   <br /><br />
   The "Panicked" condition will automatically set following panic rolls of 7+. This triggers the "More Panic" mechanics in the system. To remove the Panicked condition right click on “PANICKED”. This
@@ -99,7 +101,8 @@
 
   <h2 class="headng"><span>Skills Tab (4)</span></h2>
   The Skills tab lists the skills available to players. These are updated by the player during character creation. <br />
-  &nbsp;<span class="moskills">&nbsp;</span>&nbsp; <br />
+    <img src="https://github.com/pwatson100/alienrpg/blob/master/images/mother-instructions/moskills.webp" />
+
   Left mouse click will roll the value, taking into account current stress dice. <br />
   A Right mouse click will display a modifier dialogue box allowing you to add or subtract Base and Stress dice to the roll. <br />
   For instance, having the Field Surgeon Talent gives a +2 modification to Medical Aid, so you would add 2 to the base dice in the modifier box.
@@ -108,22 +111,26 @@
   <br /><br />
   Clicking on the spanner icon&nbsp;<span class="spanner-icon">&nbsp;</span>&nbsp;next to a skill will display the appropriate stunts for that skill at the bottom of the sheet, a second click hides
   the description. (See Skill Stunts below). <br /><br />
-  &nbsp;<span class="talent-agenda">&nbsp;</span>&nbsp;
+    <img src="https://github.com/pwatson100/alienrpg/blob/master/images/mother-instructions/talent-agenda.webp" />
+
   <br />
   The Talents and Agenda/Story Cards sections allow the player/GM to drop talent and agenda items (see below) onto the characters sheet. Clicking on the item’s name will display the items description
   at the bottom of the sheet. A second click hides the description.
   <br /><br />
-  Right Clicking on the edit icon to the right will display a context menu allowing the PCs version of the item to be edited or deleted. &nbsp;<span class="con-edit">&nbsp;</span>&nbsp; <br /><br />
+  Right Clicking on the edit icon to the right will display a context menu allowing the PCs version of the item to be edited or deleted. 
+      <img src="https://github.com/pwatson100/alienrpg/blob/master/images/mother-instructions/con-edit.webp" />
 
   <h2 class="headng"><span>Inventory Tab (5)</span></h2>
   At the top of the tab is the Encumbrance meter. This shows the "Total Carried / Maximum Encumbrance" where Maximum Encumbrance is Str *4. The two arrows on the Encumbrance show the point at which
   the PC should be taking penalties for being over encumbered.
   <br />
-  &nbsp;<span class="enc">&nbsp;</span>&nbsp;
+    <img src="https://github.com/pwatson100/alienrpg/blob/master/images/mother-instructions/enc.webp" />
+
   <br />
   When the carried items exceed this point the bar will turn red and flash.
   <br />
-  &nbsp;<span class="enc-warn">&nbsp;</span>&nbsp; <br />
+    <img src="https://github.com/pwatson100/alienrpg/blob/master/images/mother-instructions/enc-warn.webp" />
+
   <br />
   Items are dragged on to the sheet from item folders or Compendiums and by default, they will appear on the sheet as Inactive.
   <br /><br />
@@ -132,6 +139,8 @@
   For gear owned but stored elsewhere (locker/room etc.) use the "Ad Hoc" text area at the bottom of the sheet. The Quick-Insert module can be used to create a link (see Recommended Add-on Modules).
   Weapons cannot be fired when Inactive.
   <br />
+    <img src="https://github.com/pwatson100/alienrpg/blob/master/images/mother-instructions/inv-inact.webp" />
+
   &nbsp;<span class="inv-inact">&nbsp;</span>&nbsp;
   <br />
   Left clicking on the items image (1) will Activate the item. When Active right clicking on the item image will make it Inactive. Only Active weapons can be clicked on for rolls.
@@ -154,7 +163,8 @@
   Much of the Synthetic sheet is the same as the normal Character sheet so here I will outline the major differences.
   <br /><br />
   <h3 class="headng2"><span>Header (1)</span></h3>
-  &nbsp;<span class="synthetic-header">&nbsp;</span>&nbsp; <br />
+    <img src="https://github.com/pwatson100/alienrpg/blob/master/images/mother-instructions/synthetic-header.webp" />
+
 
   As Synthetics do not suffer from Stress that is omitted from their sheet. <br />
   If the player is using the Synthetic sheet as a “Secret Android” the can click on “No Stress” to make a stress roll. This will always be a 1d6 roll so always shows as “Keeping it Together”.
