@@ -64,7 +64,8 @@
   <br /><br />
 
   <h2 class="headng"><span>Characters</span></h2>
-![](https://github.com/pwatson100/alienrpg/blob/master/images/mother-instructions/character-sheet-img.webp)
+
+
 
   <h2 class="headng"><span>General Tab</span></h2>
   <br />
