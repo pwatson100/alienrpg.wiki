@@ -96,8 +96,12 @@
   In the system all the items "Active" consumable values are combined to give these totals. While not strictly as per the rules it is the most efficient way to manage these assets so some manual
   intervention may be required by the player/GM. Any adjustments need to be done in the detailed entry on the inventory tab.
   <br /><br />
+  <h2 class="headng"><span>Roll Crit (4)</span></h2>
+  Players can roll their own Critical Hits by clicking on the "Roll Crit" button. This looks for a table named "Critical injuries" for Characters. If the table does not exist an error message is
+  displayed. <br />
+  <br /><br />
 
-  <h2 class="headng"><span>Skills Tab (4)</span></h2>
+  <h2 class="headng"><span>Skills Tab (5)</span></h2>
   The Skills tab lists the skills available to players. These are updated by the player during character creation. <br />
     <img src="https://github.com/pwatson100/alienrpg/blob/master/images/mother-instructions/skills.webp" />
 
@@ -118,7 +122,7 @@
   Right Clicking on the edit icon to the right will display a context menu allowing the PCs version of the item to be edited or deleted. <br>
       <img src="https://github.com/pwatson100/alienrpg/blob/master/images/mother-instructions/con-edit.webp" />
 
-  <h2 class="headng"><span>Inventory Tab (5)</span></h2>
+  <h2 class="headng"><span>Inventory Tab (6)</span></h2>
   At the top of the tab is the Encumbrance meter. This shows the "Total Carried / Maximum Encumbrance" where Maximum Encumbrance is Str *4. The two arrows on the Encumbrance show the point at which
   the PC should be taking penalties for being over encumbered.
   <br />
@@ -139,7 +143,7 @@
   <br />
     <img src="https://github.com/pwatson100/alienrpg/blob/master/images/mother-instructions/inv-inact.webp" />
   <br />
-  Left clicking on the items image (1) will Activate the item. When Active right clicking on the item image will make it Inactive. Only Active weapons can be clicked on for rolls.
+  Left clicking on an items edit icon (2) will open the item in edit mode. Right clicking on the edit icon (2) which will display a context menu with edit/delete options.
   <br /><br />
   Items can be edited or deleted by right clicking on the edit icon (2) which will display a context menu with edit/delete options.
   <br /><br />
@@ -166,7 +170,9 @@
   If the player is using the Synthetic sheet as a “Secret Android” the can click on “No Stress” to make a stress roll. This will always be a 1d6 roll so always shows as “Keeping it Together”.
   <br /><br />
   <h3 class="headng2"><span>Details (2)</span></h3>
-  The main section of the General tab has the same fields as the Character sheet except for Signature Item as per the rules Synthetics do not have them. <br />
+  The main section of the General tab has the same fields as the Character sheet except for Signature Item as per the rules Synthetics do not have them. 
+  Players can roll their own Critical Hits by clicking on the "Roll Crit" button. This looks for a table named "Critical Injuries on Synthetics" for Androids. If the table does not exist an error message is displayed. <br />
+<br />
       <img src="https://github.com/pwatson100/alienrpg/blob/master/images/mother-instructions/synthetic-details.webp" />
 
   <h3 class="headng2"><span>Tracking (3)</span></h3>
@@ -328,10 +334,13 @@
   the Skills tab and can be viewed by the player by clicking on the name.
   <br /><br />
   <b> NOTE:</b><br />
-  Talents do not currently have an effect in the system so any impact deriving from a Talent needs to be applied manually during the game.
+   With the exception of the "Nerves of Steel" Talent, which will automatically add -2 to Stress rolls, Talents do not currently have an effect in the system so any impact deriving from a Talent needs
+  to be applied manually during the game.
+
   <br /><br />
-  For instance, the Compassion (Medic Talent) allows the PC to push their roll multiple times but the system will by default only allow a roll to be pushed once. In this situation the player should be
-  allowed to re-roll normally and manually increase their Stress.
+   For instance, the Compassion (Medic Talent) allows the PC to push their roll multiple times but the system will by default only allow a roll to be pushed once. In this situation the player should use the check box in the chat window "Allow multi-push". <br />
+  When the situation complies with the Talent criteria the player checks the box, <b>before pushing the roll</b>, they then PUSH as normal and a Stress point is added to their sheet.
+
 
   <br /><br />
   <h2 class="headng"><span>Skill-Stunt</span></h2>
@@ -366,7 +375,7 @@
   <br /><br />
   For Panic rolls, the player Left clicks on "Stress" and the result is displayed in the chat window. Right Clicking on "Stress" will display a modifier box to add or remove stress to the roll.
   <br /><br />
-  This will add/subtract the entered value (+x or -x) to the roll nad does not change the number of dice rolled.
+  This will add/subtract the entered value (+x or -x) to the roll and does not change the number of dice rolled.
   <br />
       <img src="https://github.com/pwatson100/alienrpg/blob/master/images/mother-instructions/stress-mod.webp" />
 
@@ -382,7 +391,7 @@
   On a Pushed roll the second chat message will show the total successes for both rolls.
   <br /><br />
   Some Talents enable PCs to push a roll twice. As these are situational (+2 Wits when doing X) they are very hard to code into the system. <br />
-  To allow players to make multiple PUSHes there is a check box in the chat window "Allow multi-push". <br />
+    To allow players to make multiple PUSHes there is a check box in the chat window "Allow multi-push". <br />
   When the situation complies with the Talent criteria the player checks the box, <b>before pushing the roll</b>, they then PUSH as normal and a Stress point is added to their sheet.
   <br />
       <img src="https://github.com/pwatson100/alienrpg/blob/master/images/mother-instructions/mpush1.webp" />
@@ -568,14 +577,31 @@
   While not necessary to use the Alien system of this module I would recommend installing the following Add-on modules as they make the GM's job a lot easier: <br />
   <ul>
     <li style="padding-bottom: 2%">
-      <strong style="color: deepskyblue">Dice So Nice:</strong> <br />Alien RPG supports 2 dice face types. <br />There is an issue with DsN where the dice do not pick of the correct colour when first
-      used. Just go into the DsN settings and select Black for the Theme and save. All participants will need to do this.
+      <strong style="color: deepskyblue">Dice So Nice:</strong> <br />Alien RPG supports 2 dice face types. The new version also allows the GM to add animated effects to dice rolls.
     </li>
-    <li style="padding-bottom: 2%"><strong style="color: deepskyblue">Cursor Hider:</strong> <br />Stops GM and players seeing cursors moving around the screen.</li>
+    <li style="padding-bottom: 2%">
+      <strong style="color: deepskyblue">Cursor Hider:</strong> <br />Stops GM and players seeing cursors moving around the screen. This module seems to be currently de-listed on Foundry
+    </li>
     <li style="padding-bottom: 2%">
       <strong style="color: deepskyblue">PnP - Pointer and Pings:</strong> <br />Useful for pointing things out to the players and pulling their map focus to where you want it.
     </li>
-    <li style="padding-bottom: 2%"><strong style="color: deepskyblue">Quick Insert - Search Widget:</strong> <br />Allows you to quickly search for assets and drag them directly on to the scene.</li>
+    <li style="padding-bottom: 2%">
+      <strong style="color: deepskyblue">Quick Insert - Search Widget:</strong> <br />Allows you to quickly search for assets and drag them directly on to the scene, sheets or rich text fields.
+    </li>
+    <li style="padding-bottom: 2%"><strong style="color: deepskyblue">Drag'n'Transfer :</strong> <br />This module allows you to easily transfer items from one sheet to another.</li>
+    <li style="padding-bottom: 2%">
+      <strong style="color: deepskyblue">Alien RPG CRT UI :</strong> <br />This module adds an old CRT style for Foundry's Alien RPG system sheets, chat cards, and minor tweaks to the journals and
+      interface.
+    </li>
+    <li style="padding-bottom: 2%">
+      <strong style="color: deepskyblue">Weyland - Alien UI theme :</strong> <br />The main goal of this module is to provide a complete Foundry VTT UI theming, and not only AlienRPG system sheets
+      like Alien CRT UI does. So these two modules are complementary and should be used together.
+    </li>
+    <li style="padding-bottom: 2%">
+      <strong style="color: deepskyblue">Alien RPG - Motion Tracker :</strong> <br />The module installs a button just over the chat box that you can hit. When hit, the button will scan for the
+      nearest active and visible tokens based on the selected token. This is still under development but is a really good effect to add tension to a scene.
+    </li>
   </ul>
+
 </div>
 
