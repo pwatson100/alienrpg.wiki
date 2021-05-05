@@ -579,6 +579,9 @@
     <li style="padding-bottom: 2%">
       <strong style="color: deepskyblue">Dice So Nice:</strong> <br />Alien RPG supports 2 dice face types. The new version also allows the GM to add animated effects to dice rolls.
     </li>
+<li style="padding-bottom: 2%">
+      <strong style="color: deepskyblue">Token Action HUD:</strong> <br />Fantastic module allowing you to control (make rolls etc.) the character without having to open the character sheet. 
+    </li>
     <li style="padding-bottom: 2%">
       <strong style="color: deepskyblue">Cursor Hider:</strong> <br />Stops GM and players seeing cursors moving around the screen. This module seems to be currently de-listed on Foundry
     </li>
